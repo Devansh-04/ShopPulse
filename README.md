@@ -140,5 +140,5 @@ It highlights how data analytics can help businesses understand customer behavio
 
 ## Author
 
-Devansh Singh
+**Devansh Singh**
 B.Tech IIT Guwahati
